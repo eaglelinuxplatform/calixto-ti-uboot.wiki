@@ -18,8 +18,8 @@ $ tar -xvf gcc-linaro-arm-linux-gnueabihf-4.9-2014.09_linux.tar.xz
 > Clone the Linux Source Repository
 
 ```
-$ git clone https://calixtolinuxplatform@bitbucket.org/calixtolinuxplatform/linux-calixto-am335x.git
-$ cd linux-calixto-am335x
+$ git clone https://github.com/eaglelinuxplatform/calixto-ti-uboot.git
+$ cd calixto-ti-uboot
 
 ```
 > Checkout required branch
@@ -43,8 +43,10 @@ $ export CROSS_COMPILE=arm-linux-gnueabihf-
 >Setting up the U-boot configuration for first time
 
 ```
+Refer boards.cfg file and select Target config file
+
 $ make distclean
-$ make calixto_default_defconfig 
+$ make am335x_calixto_stamp_nxt_ddr512_config 
 ```
 
 >Compiling U-boot Source
