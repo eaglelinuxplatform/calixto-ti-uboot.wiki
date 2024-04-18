@@ -46,7 +46,7 @@ $ export CROSS_COMPILE=arm-linux-gnueabihf-
 Refer boards.cfg file and select Target config file
 
 $ make distclean
-$ make am335x_calixto_stamp_nxt_ddr512_config 
+$ make am335x_calixto_nxt_ddr512_config           // config file for am335x-versa-nxt som with 512MB DDR
 ```
 
 >Compiling U-boot Source
