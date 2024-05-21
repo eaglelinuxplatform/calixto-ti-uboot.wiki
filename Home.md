@@ -15,7 +15,7 @@ $ tar -xvf gcc-linaro-arm-linux-gnueabihf-4.9-2014.09_linux.tar.xz
 
 ```
 
-> Clone the Linux Source Repository
+> Clone the U-boot Source Repository
 
 ```
 $ git clone https://github.com/eaglelinuxplatform/calixto-ti-uboot.git
